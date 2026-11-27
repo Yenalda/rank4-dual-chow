@@ -1,5 +1,5 @@
 name = "rank4DualChow"
-defaultTargets = ["RankFourDualChow", "OneLine", "OneLongLine", "Extensions"]
+defaultTargets = ["RankFourDualChow", "OneLine", "OneLongLine", "Extensions", "ThreePointLines"]
 
 [[require]]
 name = "mathlib"
@@ -17,3 +17,6 @@ name = "OneLongLine"
 
 [[lean_lib]]
 name = "Extensions"
+
+[[lean_lib]]
+name = "ThreePointLines"

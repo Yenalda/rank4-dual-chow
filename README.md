@@ -14,6 +14,8 @@ This covers all rank-four paving matroids (where $k=2$) as well as rank-four pro
 
 The [companion theorem](EXTENSIONS.md) proves strict interlacing when all lines of at least three points lie in one plane, or when the union of every pair of such lines has rank four. This includes all configurations with at most two long lines. The [one-long-line note](ONE-LONG-LINE.md) gives a shorter argument in that case, starting from the [truncation calculation](NOTE.md).
 
+A [further theorem](THREE-POINT-LINES.md) allows mixed coplanar and skew pairs when each plane has at most $(k+1)/2$ three-point lines, with $k$ its number of points and every line of the matroid of size at most three.
+
 ## Flag counts
 
 Write $n,\ell,h$ for the numbers of points, lines and planes. Let $b$ count point–plane incidences and $j$ count line–plane incidences. Set
