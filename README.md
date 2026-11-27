@@ -10,6 +10,10 @@ Research note for open review. We make no priority claim.
 
 This covers all rank-four paving matroids (where $k=2$) as well as rank-four projective and affine geometries. The question is the rank-four restriction of the augmentation and interlacing statement accompanying [Caiolo–Ferroni–Hoster, Conjecture 7.3](https://arxiv.org/abs/2605.28474). Their Corollary 6.11 treats uniform matroids. [Cinna Davis's construction](https://itsdavis.com/solved-conjectures/results/caiolo-ferroni-hoster/) gives counterexamples at rank five. This note addresses the equal-line-size class in rank four.
 
+## Extensions with long lines
+
+The [companion theorem](EXTENSIONS.md) proves strict interlacing when all lines of at least three points lie in one plane, or when the union of every pair of such lines has rank four. This includes all configurations with at most two long lines. The [one-long-line note](ONE-LONG-LINE.md) gives a shorter argument in that case, starting from the [truncation calculation](NOTE.md).
+
 ## Flag counts
 
 Write $n,\ell,h$ for the numbers of points, lines and planes. Let $b$ count point–plane incidences and $j$ count line–plane incidences. Set
