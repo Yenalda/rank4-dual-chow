@@ -1,5 +1,7 @@
 # Strict interlacing for rank-four dual Chow polynomials with equal line sizes
 
+[Prior work and scope](PRIOR-WORK.md) records the earlier real-rootedness results and the scope of the interlacing claims.
+
 **[Yenalda](https://github.com/Yenalda), with ChatGPT (OpenAI Codex).** 27 November 2026.
 
 **AI contribution.** Yenalda directed the research and set the publication criteria. ChatGPT (OpenAI Codex) helped explore the problem, developed the proof, and drafted the note and the Lean checks.

@@ -1,5 +1,7 @@
 # Strict interlacing with coplanar or pairwise skew long lines
 
+[Prior work and scope](PRIOR-WORK.md) records the earlier real-rootedness results and the scope of the interlacing claims.
+
 **Yenalda, with ChatGPT (OpenAI Codex).** 27 November 2026.
 
 Yenalda directed the research and set the publication criteria. ChatGPT (OpenAI Codex) developed and checked the incidence arguments and drafted the note. Priority is unestablished.

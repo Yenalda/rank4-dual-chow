@@ -1,5 +1,7 @@
 # Strict interlacing with sparsely distributed three-point lines
 
+[Prior work and scope](PRIOR-WORK.md) records the earlier real-rootedness results and the scope of the interlacing claims.
+
 **Yenalda, with ChatGPT (OpenAI Codex).** 27 November 2026.
 
 Yenalda directed the research and set the publication criteria. ChatGPT (OpenAI Codex) derived the bounds, drafted the proof and verified the numerical lemmas in Lean. Priority is unestablished.

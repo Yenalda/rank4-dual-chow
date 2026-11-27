@@ -1,5 +1,7 @@
 # Interlacing for rank-four truncations with one long line
 
+[Prior work and scope](PRIOR-WORK.md) records the earlier real-rootedness results and the scope of the interlacing claims.
+
 Yenalda, with ChatGPT (OpenAI Codex). Local research note, 27 November 2026.
 
 **Result.** Let $M$ be the rank-four truncation of $U_{2,m}\oplus U_{t,t}$, where $m,t\ge2$. The dual Chow and dual right augmented Chow polynomials of $M$ have simple negative real roots, and the roots of the former strictly interlace those of the latter. For $m\ge3$, the construction has a line of $m$ points and all other lines have two points. This complements our [equal-line-size case](https://github.com/Yenalda/rank4-dual-chow). The result is local and priority is unestablished.
