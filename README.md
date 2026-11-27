@@ -1,6 +1,8 @@
 # Strict interlacing for rank-four dual Chow polynomials with equal line sizes
 
-Research note by [Yenalda](https://github.com/Yenalda), developed with OpenAI Codex assistance. 27 November 2026.
+A research collaboration between [Yenalda](https://github.com/Yenalda) and ChatGPT (OpenAI Codex). 27 November 2026.
+
+Research note for open review. We make no priority claim.
 
 **Theorem.** Let $M$ be a finite simple rank-four matroid in which every rank-two flat contains the same number $k$ of points. Its dual Chow polynomial $H_M^*$ and its dual right augmented Chow polynomial $F_M^*$ both have simple negative real roots. The three roots of $H_M^*$ strictly interlace the four roots of $F_M^*$.
 
