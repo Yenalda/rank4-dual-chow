@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this research note and credit the AI assistance described in the README."
+title: "Strict interlacing for rank-four dual Chow polynomials with equal line sizes"
+authors:
+  - family-names: Yenalda
+    website: "https://github.com/Yenalda"
+date-released: 2026-11-27
+url: "https://github.com/Yenalda/rank4-dual-chow"
+abstract: "A research note on strict interlacing, written with ChatGPT (OpenAI Codex)."

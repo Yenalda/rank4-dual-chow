@@ -1,6 +1,8 @@
 # Strict interlacing for rank-four dual Chow polynomials with equal line sizes
 
-A research collaboration between [Yenalda](https://github.com/Yenalda) and ChatGPT (OpenAI Codex). 27 November 2026.
+**[Yenalda](https://github.com/Yenalda), with ChatGPT (OpenAI Codex).** 27 November 2026.
+
+**AI contribution.** Yenalda directed the research and set the publication criteria. ChatGPT (OpenAI Codex) helped explore the problem, developed the proof, and drafted the note and the Lean checks.
 
 Research note for open review. We make no priority claim.
 
